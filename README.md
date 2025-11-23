@@ -6,6 +6,12 @@
 </p>
 
 
+## Changelog
+
+**v1.1**
+- Rounded outer corners (sketch fillets)
+- Optional mounting holes: 0 / 4 / 6 / 8
+- Custom hole diameter
 
 
 # Skådis Panel Generator (Fusion 360 Script)
