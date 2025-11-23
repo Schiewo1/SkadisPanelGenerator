@@ -1,3 +1,13 @@
+
+
+
+<p align="center">
+  <img src="images/SkadisPanelGenerator-logo.png" width="600" alt="SkadisPanelGenerator Logo">
+</p>
+
+
+
+
 # Skådis Panel Generator (Fusion 360 Script)
 
 This Fusion 360 script generates a fully parameterized Skådis-style pegboard panel with:
